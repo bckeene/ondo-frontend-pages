@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,600&family=Space+Grotesk:wght@600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #394855;
+  background: #d5e9d9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.solar-landing {
+  display: grid;
+  min-height: 100vh;
+  padding: clamp(18px, 4vw, 54px);
+  place-items: center;
+  background: #d5e9d9;
+}
+
+.solar-frame {
+  position: relative;
+  overflow: hidden;
+  width: min(100%, 1540px);
+  min-height: min(86vh, 850px);
+  border: 1px solid #85a8a2;
+  border-radius: 72px 12px 72px 12px;
+  background: #cbe8df;
+}
+
+.solar-header {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 clamp(30px, 4vw, 66px);
+  padding: 50px 0 24px;
+  border-bottom: 1px solid #85a8a2;
+  color: #394855;
+  font-size: 14px;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.solar-brand {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: #394855;
+  font: 700 16px 'Space Grotesk', sans-serif;
+  letter-spacing: .3em;
+  text-decoration: none;
+}
+
+.solar-copy {
+  position: relative;
+  z-index: 3;
+  width: min(72%, 1000px);
+  margin: clamp(90px, 13vh, 150px) 0 0 clamp(30px, 4vw, 66px);
+}
+
+.solar-eyebrow {
+  color: #1c4f63;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.solar-copy h1 {
+  margin: 28px 0 26px;
+  color: #394855;
+  font: 300 clamp(64px, 8.5vw, 132px)/.9 'Fraunces', serif;
+  letter-spacing: -.065em;
+}
+
+.solar-copy p {
+  max-width: 680px;
+  margin: 0 0 36px;
+  color: #1c4f63;
+  font-size: clamp(16px, 1.5vw, 22px);
+  line-height: 1.6;
+}
+
+.solar-cta {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  padding: 12px 24px;
+  border: 1px solid #0d626d;
+  border-radius: 999px;
+  color: #fff;
+  background: #0d626d;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.solar-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(13, 98, 109, .2);
+}
+
+.solar-orb {
+  position: absolute;
+  top: -9%;
+  right: -2%;
+  width: min(34vw, 480px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #c05845;
+  opacity: .74;
+}
+
+.solar-forecast {
+  position: absolute;
+  z-index: 3;
+  right: 4%;
+  bottom: 5%;
+  width: min(44%, 660px);
+  padding: 18px 22px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, .25);
+  backdrop-filter: blur(10px);
+}
+
+.solar-forecast__readings {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.solar-forecast__readings > div {
+  display: flex;
+  min-height: 100px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 10px 22px;
+  border-left: 1px solid #85a8a2;
+}
+
+.solar-forecast span {
+  color: #1c4f63;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.solar-forecast strong {
+  color: #394855;
+  font-size: 28px;
+}
+
+.solar-health {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 22px 0;
+  color: #56624c !important;
+  text-transform: none !important;
+}
+
+.solar-health i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #56624c;
+}
+
+.solar-leaf {
+  position: absolute;
+  width: 360px;
+  height: 650px;
+  border: 2px solid #0d626d;
+  border-radius: 100% 0 100% 0;
+  opacity: .85;
+}
+
+.solar-leaf--one {
+  right: -8%;
+  bottom: -55%;
+  transform: rotate(55deg);
+}
+
+.solar-leaf--two {
+  right: 8%;
+  bottom: -65%;
+  transform: rotate(35deg);
+}
+
+.solar-gallery-link {
+  position: absolute;
+  z-index: 4;
+  right: 4%;
+  bottom: 2%;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: #1c4f63;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.solar-landing :focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #0d626d;
+}
+
+@media (max-width: 760px) {
+  .solar-frame {
+    min-height: calc(100vh - 32px);
+    border-radius: 38px 8px;
+  }
+
+  .solar-header {
+    padding-top: 28px;
+  }
+
+  .solar-header > span {
+    font-size: 10px;
+  }
+
+  .solar-copy {
+    width: calc(100% - 50px);
+    margin-top: 70px;
+    margin-left: 25px;
+  }
+
+  .solar-copy h1 {
+    font-size: clamp(54px, 17vw, 78px);
+  }
+
+  .solar-orb {
+    width: 250px;
+    right: -120px;
+  }
+
+  .solar-forecast {
+    right: 20px;
+    bottom: 70px;
+    left: 20px;
+    width: auto;
+  }
+
+  .solar-forecast__readings > div {
+    min-height: 80px;
+    padding: 8px 12px;
+  }
+
+  .solar-forecast strong {
+    font-size: 21px;
+  }
+
+  .solar-gallery-link {
+    right: 24px;
+  }
+}
+
+@media (max-height: 760px) and (min-width: 761px) {
+  .solar-copy {
+    margin-top: 55px;
+  }
+
+  .solar-copy h1 {
+    font-size: 76px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: .01ms !important;
+  }
+
+  .solar-cta:hover {
+    transform: none;
+  }
+}
